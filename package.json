@@ -81,7 +81,7 @@
     "@types/debug": "4.1.13",
     "@types/jest": "30.0.0",
     "@types/node": "26.6.12",
-    "@types/sinon": "22.0.0",
+    "@types/sinon": "22.0.2",
     "@typescript-eslint/eslint-plugin": "8.76.0",
     "@typescript-eslint/parser": "8.76.0",
     "eslint": "9.39.4",
