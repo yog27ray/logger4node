@@ -72,8 +72,8 @@
     "uuid": "14.0.3"
   },
   "devDependencies": {
-    "@babel/core": "7.29.7",
-    "@babel/preset-env": "7.29.7",
+    "@babel/core": "7.29.19",
+    "@babel/preset-env": "7.29.17",
     "@rollup/plugin-commonjs": "29.1.1",
     "@rollup/plugin-json": "6.1.0",
     "@rollup/plugin-node-resolve": "16.1.0",
